@@ -1,0 +1,9 @@
+STUDENT PERFORMANCE - EDA REPORT
+Rows and columns: (20, 6)
+Average final score: 70.70
+Average study hours: 3.65
+Pass counts:
+Result
+Pass                 15
+Needs Improvement     5
+Study hours/final score correlation: 0.99
